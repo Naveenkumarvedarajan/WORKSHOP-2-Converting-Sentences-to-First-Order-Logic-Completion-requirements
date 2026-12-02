@@ -1,0 +1,1 @@
+# WORKSHOP-2-Converting-Sentences-to-First-Order-Logic-Completion-requirements

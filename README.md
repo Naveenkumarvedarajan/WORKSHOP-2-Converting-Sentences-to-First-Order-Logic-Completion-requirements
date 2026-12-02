@@ -1,7 +1,7 @@
 # Workshop 2: Converting Sentences to First-Order Logic (FOL)
 
-**Developer:** Naveen kumar V
-**Register Number:** 212223230140
+## Developer:  Naveen kumar V
+## Register Number: 212223230140
 
 ## Aim
 To write and execute a Python program that converts the given English statements into First-Order Logic (FOL) expressions and verifies them against a student knowledge base.
